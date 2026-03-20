@@ -1,0 +1,6 @@
+@CMWhatsAppForwarder_HostAddress = http://localhost:5011
+
+GET {{CMWhatsAppForwarder_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
